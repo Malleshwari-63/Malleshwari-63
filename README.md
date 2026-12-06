@@ -5,9 +5,9 @@
   <img src="https://komarev.com/ghpvc/?username=malleshwari-63&label=Profile%20Views&color=0e75b6&style=flat" alt="profile views" />
 </p>
 
-<p align="center">
+<!-- <p align="center">
   <img src="https://media.giphy.com/media/qgQUggAC3Pfv687qPC/giphy.gif" width="300" />
-</p>
+</p> -->
 
 ---
 
